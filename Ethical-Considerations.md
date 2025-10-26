@@ -1,4 +1,4 @@
-**Ethical Issues: **
+**Ethical Issues:** 
 TripRace has been designed with the Ethics for Interaction Design framework as a guideline. All decisions at every stage of the project’s lifecycle have been aligned with user welfare, social justice, and technology stewardship.
 
 **Balance of playfulness, transparency, and agency:**
